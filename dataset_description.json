@@ -1,0 +1,34 @@
+{
+  "Name": "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Wu, Qiao"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.24633114.v1",
+    "https://figshare.com/articles/dataset/_b_Dynamic_Assessment_of_Cerebral_Hemodynamics_in_Depressive_Patients_Under_b_b_Modified_Electroconvulsive_Therapy_b_/24633114",
+    "https://doi.org/10.2147/ndt.s499134"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "855021f909",
+      "CodeURL": "https://github.com/nemarDatasets/nm000771/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/_b_Dynamic_Assessment_of_Cerebral_Hemodynamics_in_Depressive_Patients_Under_b_b_Modified_Electroconvulsive_Therapy_b_/24633114",
+      "DOI": "10.6084/m9.figshare.24633114.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Wu, Qiao. \"Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy\". https://figshare.com/articles/dataset/_b_Dynamic_Assessment_of_Cerebral_Hemodynamics_in_Depressive_Patients_Under_b_b_Modified_Electroconvulsive_Therapy_b_/24633114, and this NEMAR deposit.",
+  "EthicsApprovals": [
+    "This study was granted ethical approval by the Ethics Committee of the Sichuan Mental Health Center."
+  ],
+  "Version": "1.0.0"
+}

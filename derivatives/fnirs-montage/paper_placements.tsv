@@ -1,0 +1,2 @@
+evidence_id	file	line	kind	role	label	assigned_to	x	y	z	space	quote
+E0001	sourcedata/paper/10.2147_ndt.s499134.txt	44	label	source	Fpz		0.11	88.25	-1.71	standard_1005 template (fsaverage MRI mm)	Each channel consists of a source-detector pair at a distance of 3 cm and were placed with reference to the 10–20 system (Source 9 is located at Fpz).

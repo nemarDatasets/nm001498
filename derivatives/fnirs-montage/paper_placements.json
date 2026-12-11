@@ -1,0 +1,38 @@
+{
+  "evidence_id": {
+    "Description": "row id"
+  },
+  "file": {
+    "Description": "text file of this dataset the placement is quoted from"
+  },
+  "line": {
+    "Description": "line number in that file (1-based)"
+  },
+  "kind": {
+    "Description": "label: a standard 10-05 position named in a placement statement; coordinate: a row of a coordinate table"
+  },
+  "role": {
+    "Description": "what the statement places: source, detector, source+detector, channel or probe-region"
+  },
+  "assigned_to": {
+    "Description": "optode or channel the text explicitly ties the position to (S<n>, D<n>, CH<n>); empty when the text names the position without a number"
+  },
+  "x": {
+    "Description": "x of the position",
+    "Units": "mm"
+  },
+  "y": {
+    "Description": "y",
+    "Units": "mm"
+  },
+  "z": {
+    "Description": "z",
+    "Units": "mm"
+  },
+  "space": {
+    "Description": "label rows: standard_1005 template position in fsaverage MRI mm; coordinate rows: the space the text states (MNI used as fsaverage MRI mm, Talairach as reported)"
+  },
+  "quote": {
+    "Description": "the line of text the placement comes from"
+  }
+}
