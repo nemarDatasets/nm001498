@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wu, Qiao": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.24633114.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.2147/ndt.s499134",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001498",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001498",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "119 MB (39 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to assess cerebral hemodynamics in a patient with major depressive disorder across stages of modified electroconvulsive therapy, alongside healthy controls. Recordings include a resting-state run and a verbal fluency task acquired with a 53-channel system. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "53-channel fNIRS (690/830 nm, 20 Hz, Wuhan Znion BS-3000) recorded during a 5-minute rest and a verbal fluency task. The MDD patient was measured before and after each ECT session across six sessions, and controls completed one verbal fluency run. Event markers come from the Mark column of the exported tables.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Major Depressive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
+    },
+    {
+      "term": "Electroconvulsive Therapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004565"
+    },
+    {
+      "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "verbal fluency task"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "1d253340e4734e360448cb44333cc92af6c1ae6a7010f9d80c509cce5ac2829e"
+}
