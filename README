@@ -1,99 +1,23 @@
 # Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.2147%2Fndt.s499134-blue)](https://doi.org/10.2147/ndt.s499134)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview
 
-## Original description (repository metadata, shortened)
+This BIDS dataset (`nm001498`) contains NIRS recordings converted to BIDS format.
+- **Authors**: Wu, Qiao
+- **License**: CC-BY-4.0
+- **Source**: https://figshare.com/articles/dataset/_b_Dynamic_Assessment_of_Cerebral_Hemodynamics_in_Depressive_Patients_Under_b_b_Modified_Electroconvulsive_Therapy_b_/24633114
 
-This study employs functional Near-Infrared Spectroscopy (fNIRS) to dynamically assess disparities in cerebral hemodynamics between Major Depressive Disorder (MDD) patients and a matched control
+## Dataset Summary (Verified from BIDS Files)
 
+- **Participants**: 27 (`sub-*` directories)
+- **Sessions**: 6
+- **Recordings**: 38
+- **Modalities / Data Types**: NIRS
+- **File Formats**: SNIRF
+- **Tasks**: rest, vft
+- **Channel Counts**: 106
+- **Sampling Rates**: 20.0 Hz
 
-## Citation and contact
+## Organization
 
-Wu, Qiao. "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy". https://figshare.com/articles/dataset/_b_Dynamic_Assessment_of_Cerebral_Hemodynamics_in_Depressive_Patients_Under_b_b_Modified_Electroconvulsive_Therapy_b_/24633114. This deposit is a preserving BIDS structure BIDS conversion of that release.
-
-## Source
-
-- Repository: figshare (figshare:24633114)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.24633114.v1
-- URL: https://figshare.com/articles/dataset/_b_Dynamic_Assessment_of_Cerebral_Hemodynamics_in_Depressive_Patients_Under_b_b_Modified_Electroconvulsive_Therapy_b_/24633114
-- Creators (repository metadata): Wu, Qiao
-- Publication year: 2023
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Candidate paper (census link probable, not confirmed): doi:10.2147/ndt.s499134 (Pilot Study of Cerebral Hemodynamics in Depressive Patient Under Electroconvulsive Therapy)
-
-
-## Licence and ethics status (2026-12-06)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: This study was granted ethical approval by the Ethics Committee of the Sichuan Mental Health Center.
-
-
-## At a glance
-
-- 27 participant(s); 6 session(s); 38 SNIRF recording(s); task(s): rest, vft; device (sidecar): Wuhan Znion Medical Technology BS-3000; sampling 20.0 Hz (conversion is preserving BIDS structure; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 38 of 38 selected (table files in the release); subjects: 27; total duration: 1.837 h.
-- fNIRS recording files found by the census, by format: {'table': 38}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 38}. They stay available from the source repository.
-- Tasks (BIDS task labels): rest, vft.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 4028}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 27 converted subjects. Columns group come from the source participants.tsv or the recording file headers (27 subjects).
-- group is the release folder of the recording, verbatim: 'MDD' = folder 'MDD subject' (the patient); 'Join the group' = folder 'normal_task-Join the group' (controls sub-01..sub-22); 'Not in the group' = folder 'normal_task_Not in the group' (controls sub-23..sub-26). The release does not explain the two control folder names.
-- Census value, population: possibly clinical (text mentions disorder) (source: metadata text).
-
-## Conversion
-
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- 53-channel fNIRS recordings (690/830 nm, 20 Hz) exported in the Hitachi ETG csv layout (Mode '53'): 40 header lines ending with 'Data', then 'Probe1,CH1(690.0),CH1(830.0),...,CH53(830.0),Mark,Time,BodyMovement,RemovalMark,PreScan'; CH<k>(<wavelength>) are raw light intensities (unit not stated). The MDD patient has one session per ECT stage (ses-Pre, ses-First, ses-Second, ses-Third, ses-Fourth, ses-Last; the source spells the first VFT file 'Frist') with a resting (task-rest, 300 s) and a verbal-fluency (task-vft, 150 s) run; controls have one vft run (no session).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 20 Hz (file header 'Sampling Period[s],0.05' (all 38 files)).
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 76 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Events come from the Mark column: codes 1 and 2, one mark each per file (task block start/end per the header block timing Pre Time 30 s / Post Time 210 s for REST and 60 s for VFT). trial_type is the raw code; durations unknown.
-
-## Known gaps
-
-- no associated paper identified.
-- control task label vft is inferred from the header block timing (Pre/Post/Recovery 30/60/60 s, identical to the patient's -ECT-VFT files) and the 150 s duration; the folder only says 'normal_task'.
-- no source/detector pairs or optode positions in the release: S<k>_D<k> = channel k.
-- intensity unit and device model not stated.
-- recording headers state Age and Sex per file; they are not carried into participants.tsv by the table reader.
-- recording headers state analysis settings (Moving Average 5 s) and per-channel 'Exception Ch' flags whose meaning is not stated; channel status is not derived from them.
-- BodyMovement, RemovalMark and PreScan columns are not converted.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Paper: Qiao Wu (first author) (2024). Pilot Study of Cerebral Hemodynamics in Depressive Patient Under Electroconvulsive Therapy. Neuropsychiatric Disease and Treatment. https://doi.org/10.2147/ndt.s499134
-- Association with this dataset: confirmed (data statement: fNIRS data on figshare (private link figshare.com/s/20438fed9a5f2de9b235) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.24633 [...]; N: 1 MDD patient + 26 healthy controls (4 controls excluded, 22 analysed) / deposit 27 sub-* folders (group 'Join the group' 22, 'Not in the group' 4, MDD 1); 6 [...]; task: 5-min eyes-closed rest then verbal fluency task (VFT), patient re-measured after each of 5 ECT sessions / deposit TaskName vft (32 recordings) and rest (6 [...]; device: BS-3000 (Wuhan Znion), 53 channels, 690/830 nm, 20 Hz / deposit table export, 53 channels, 690/830 nm, 20 Hz; authors: Wu Q, Sun W, Liu J, Zhang P (Neuropsychiatric Disease and Treatment) / deposit Authors: Wu, Qiao).
-- Checked against this deposit at commit dd7b3e511471 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (4): device.wavelengths_nm (690, 830); device.sampling_rate_hz (20); placement.n_channels (53); participants.n (27).
-- Filled in from the paper (4): Manufacturer = Wuhan Znion Medical Technology in *_nirs.json (38 files) (doi:10.2147/ndt.s499134, page 3, paragraph 16); ManufacturersModelName = BS-3000 in *_nirs.json (38 files) (doi:10.2147/ndt.s499134, page 3, paragraph 16); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to Fpz, over prefrontal cortex, pre-motor and supplementary motor a [...] in *_nirs.json (38 files) (doi:10.2147/ndt.s499134, page 3, paragraph 16; rule: descriptive); EthicsApprovals = This study was granted ethical approval by the Ethics Committee of the Sichuan Mental Health Center. in dataset_description.json (doi:10.2147/ndt.s499134, page 13, paragraph 67).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): placement.sd_distance_mm (30); placement.digitized (yes); placement.digitizer (3D digitizer NirMap (Wuhan Union Medical Technology); reference points Nz, Cz, A [...]); placement.regions (prefrontal cortex, pre-motor and supplementary motor area, frontal eye field, Br [...]); participants.age_mean (healthy_controls: 26.55); participants.age_sd (healthy_controls: 2.44); participants.age_unit (years); participants.population (adults, patients: major depressive disorder (1 patient under ECT)).
-- Disagrees (2): placement.n_sources: deposit 53, paper 16; placement.n_detectors: deposit 53, paper 16. The data were kept; see Known issues.
-- Ethics (paper): "This study was granted ethical approval by the Ethics Committee of the Sichuan Mental Health Center." (doi:10.2147/ndt.s499134, page 13, paragraph 67); consent: "Written informed consent, including consent for publication, was obtained from all participants prior to their involvement in the study. || Consent to participate in the study was obtained in writing from the legal guardians or next of kin of each participant involved.".
-
-## Known issues
-
-- Paper/report check, placement.n_sources: the paper states 16 (doi:10.2147/ndt.s499134, page 3, paragraph 16); the deposited data show 53. The data were kept as released (raw data are the reference).
-- Paper/report check, placement.n_detectors: the paper states 16 (doi:10.2147/ndt.s499134, page 3, paragraph 16); the deposited data show 53. The data were kept as released (raw data are the reference).
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 38 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+Data are organized in standard BIDS layout with per-subject directories (`sub-*`), modality subdirectories (`nirs`), `participants.tsv`, `dataset_description.json`, and `CHANGES`.
