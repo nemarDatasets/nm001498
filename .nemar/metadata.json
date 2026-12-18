@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to assess cerebral hemodynamics in a patient with major depressive disorder across stages of modified electroconvulsive therapy, alongside healthy controls. Recordings were acquired during resting state and a verbal fluency task. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
-  "methods_description": "53-channel fNIRS recordings (690/830 nm, 20 Hz) were acquired with a Wuhan Znion BS-3000 device. The MDD patient was measured at six ECT stages (a 300 s eyes-closed rest and a 150 s verbal fluency task); 26 healthy controls completed one verbal fluency run. Signal tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 27 patients with depression undergoing modified electroconvulsive therapy (MECT). It captures dynamic changes in cerebral hemodynamics across multiple sessions, with resting-state and verbal fluency task (VFT) recordings. Data are provided in SNIRF format and organized according to BIDS-NIRS.",
+  "methods_description": "NIRS recordings were acquired with 106 channels at a 20 Hz sampling rate across up to 6 sessions per participant, during rest and verbal fluency task conditions. Original figshare data were converted to BIDS-NIRS with SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,9 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Major Depressive Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Electroconvulsive Therapy",
@@ -24,13 +22,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004565"
     },
     {
+      "term": "Depressive Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003866"
+    },
+    {
       "term": "cerebral hemodynamics"
     },
     {
       "term": "verbal fluency task"
-    },
-    {
-      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -42,7 +42,7 @@
     {
       "identifier": "10.2147/ndt.s499134",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001498",
@@ -68,7 +68,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "1d253340e4734e360448cb44333cc92af6c1ae6a7010f9d80c509cce5ac2829e"
+  "source_hash": "e1c1b08ec3fd9a326ff1e77e41f37bc83641f219bc5ccf51bd396090e13faa40"
 }
