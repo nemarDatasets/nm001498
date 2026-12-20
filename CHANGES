@@ -1,5 +1,8 @@
-1.0.1 2026-12-18
-  - Updated README with factual dataset summary matching exact file counts (27 participants, 38 recordings, NIRS, SNIRF, 106 channels, 20.0 Hz).
+1.0.2	2026-12-20
+	- Expanded README.md with study design (patient vs. healthy control cohorts, participants.tsv group meanings, 6 longitudinal MECT sessions, and rest/VFT task coverage), removed private repository CodeURL from GeneratedBy, renamed README to README.md, and wrote official CC-BY-4.0 LICENSE text.
+
+1.0.1	2026-12-18
+	- Updated README with factual dataset summary matching exact file counts (27 participants, 38 recordings, NIRS, SNIRF, 106 channels, 20.0 Hz).
 
 1.0.0	2026-12-15
-  - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+	- Initial BIDS-NIRS (SNIRF) release with scrubbed recording headers, NeuralReport QC, and verified SourceDatasets and EthicsApprovals.

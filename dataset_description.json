@@ -13,10 +13,8 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "855021f909",
-      "CodeURL": "https://github.com/nemarDatasets/nm000771/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "BIDS-NIRS SNIRF converter",
+      "Description": "Conversion of the public Figshare fNIRS release to BIDS-NIRS (SNIRF)."
     }
   ],
   "SourceDatasets": [
@@ -30,5 +28,5 @@
   "EthicsApprovals": [
     "This study was granted ethical approval by the Ethics Committee of the Sichuan Mental Health Center."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
