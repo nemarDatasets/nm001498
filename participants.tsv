@@ -1,28 +1,28 @@
-participant_id	group
-sub-01	Join the group
-sub-02	Join the group
-sub-03	Join the group
-sub-04	Join the group
-sub-05	Join the group
-sub-06	Join the group
-sub-07	Join the group
-sub-08	Join the group
-sub-09	Join the group
-sub-10	Join the group
-sub-11	Join the group
-sub-12	Join the group
-sub-13	Join the group
-sub-14	Join the group
-sub-15	Join the group
-sub-16	Join the group
-sub-17	Join the group
-sub-18	Join the group
-sub-19	Join the group
-sub-20	Join the group
-sub-21	Join the group
-sub-22	Join the group
-sub-23	Not in the group
-sub-24	Not in the group
-sub-25	Not in the group
-sub-26	Not in the group
-sub-MDD01	MDD
+participant_id	group	cohort
+sub-01	Join the group	healthy_control_included
+sub-02	Join the group	healthy_control_included
+sub-03	Join the group	healthy_control_included
+sub-04	Join the group	healthy_control_included
+sub-05	Join the group	healthy_control_included
+sub-06	Join the group	healthy_control_included
+sub-07	Join the group	healthy_control_included
+sub-08	Join the group	healthy_control_included
+sub-09	Join the group	healthy_control_included
+sub-10	Join the group	healthy_control_included
+sub-11	Join the group	healthy_control_included
+sub-12	Join the group	healthy_control_included
+sub-13	Join the group	healthy_control_included
+sub-14	Join the group	healthy_control_included
+sub-15	Join the group	healthy_control_included
+sub-16	Join the group	healthy_control_included
+sub-17	Join the group	healthy_control_included
+sub-18	Join the group	healthy_control_included
+sub-19	Join the group	healthy_control_included
+sub-20	Join the group	healthy_control_included
+sub-21	Join the group	healthy_control_included
+sub-22	Join the group	healthy_control_included
+sub-23	Not in the group	healthy_control_excluded_qc
+sub-24	Not in the group	healthy_control_excluded_qc
+sub-25	Not in the group	healthy_control_excluded_qc
+sub-26	Not in the group	healthy_control_excluded_qc
+sub-MDD01	MDD	mdd_patient_mect

@@ -1,3 +1,6 @@
+1.0.3	2026-12-20
+	- Added explicit cohort column to participants.tsv and full group/cohort level definitions to participants.json matching the README study design.
+
 1.0.2	2026-12-20
 	- Expanded README.md with study design (patient vs. healthy control cohorts, participants.tsv group meanings, 6 longitudinal MECT sessions, and rest/VFT task coverage), removed private repository CodeURL from GeneratedBy, renamed README to README.md, and wrote official CC-BY-4.0 LICENSE text.
 

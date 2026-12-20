@@ -1,8 +1,21 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject identifier (sub-01..sub-26 for healthy controls; sub-MDD01 for the MDD patient)"
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Original group label from the upstream Figshare release",
+    "Levels": {
+      "Join the group": "Healthy control participant included in the published analysis (n=22, sub-01..sub-22)",
+      "Not in the group": "Healthy control participant excluded from the published analysis due to suboptimal data quality (n=4, sub-23..sub-26)",
+      "MDD": "Major Depressive Disorder patient undergoing five longitudinal modified electroconvulsive therapy sessions (n=1, sub-MDD01)"
+    }
+  },
+  "cohort": {
+    "Description": "Explicit English cohort classification corresponding to the upstream group labels",
+    "Levels": {
+      "healthy_control_included": "Healthy control retained in published analysis (group='Join the group')",
+      "healthy_control_excluded_qc": "Healthy control excluded from published analysis due to data quality (group='Not in the group')",
+      "mdd_patient_mect": "Major Depressive Disorder patient receiving MECT (group='MDD')"
+    }
   }
 }
