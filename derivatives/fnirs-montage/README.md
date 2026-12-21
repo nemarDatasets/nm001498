@@ -1,5 +1,5 @@
 
-The recordings of this dataset carry no optode positions. This derivative (geomd0_v26, base commit `fc8d668c017d3928a795d6958a8a697ea0e49a15`, refs/remotes/origin/main of the paper-lane clone) records the placements the dataset's own paper text, README, dataset_description.json and sourcedata documentation state, with the quoted line, file and line number as evidence. Raw files are not modified.
+The recordings of this dataset carry no optode positions. This derivative records the placements the dataset's own paper text, README, dataset_description.json and sourcedata documentation state, with the quoted line, file and line number as evidence. Raw files are not modified.
 
 ## Tier T7p (heuristic)
 
