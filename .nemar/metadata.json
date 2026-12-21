@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy",
-  "description": "This dataset contains raw prefrontal functional near-infrared spectroscopy (fNIRS) recordings converted to BIDS-NIRS (SNIRF). It compares cerebral hemodynamics of one treatment-resistant depressive patient, assessed across six sessions (a baseline plus a follow-up after each of five right unilateral modified electroconvulsive therapy (MECT) treatments), with those of 26 healthy male controls. Four of the 26 controls (sub-23 to sub-26) were excluded from the published analysis because of suboptimal data quality but are retained here as released. Recordings cover a Chinese phonological verbal fluency task and, for the patient, a 5-minute eyes-closed resting state.",
-  "methods_description": "Data were acquired with a Wuhan Znion BS-3000 53-channel fNIRS system (16 sources, 16 detectors, 690 and 830 nm, 3 cm source-detector spacing over prefrontal cortex, 20 Hz sampling). The patient was assessed at baseline and 8-24 hours after each of five MECT treatments. Each assessment included a resting-state recording followed by a verbal fluency task. Healthy controls completed the verbal fluency task once.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral hemodynamics in one patient with treatment-resistant major depressive disorder across five sessions of right unilateral modified electroconvulsive therapy (MECT), alongside 26 matched healthy male controls. Participants performed a Chinese phonological verbal fluency task, and the patient also completed 5-minute eyes-closed resting-state recordings at baseline and after each treatment. Data were converted to BIDS-NIRS (SNIRF) from a public Figshare release.",
+  "methods_description": "Recordings used a Wuhan Znion BS-3000 53-channel fNIRS system (16 sources, 16 detectors, 690 and 830 nm, 3 cm source-detector spacing over prefrontal cortex, 20 Hz sampling). The MDD patient was assessed at baseline and 8-24 hours after each of five MECT treatments, while healthy controls were recorded once during the verbal fluency task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,23 +16,24 @@
     {
       "term": "Electroconvulsive Therapy",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004565"
     },
     {
-      "term": "Depressive Disorder, Major",
+      "term": "Major Depressive Disorder",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "verbal fluency task"
     },
     {
       "term": "cerebral hemodynamics"
-    },
-    {
-      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -73,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "27d8ab58cf3d83ff418cfce38659eae85847db2b4c430d6a2e8b80033fc79e6c"
+  "source_hash": "c2a45052df0acea87641e2a869adf8994152a939665f68c3fb9fed3650d42a36"
 }
