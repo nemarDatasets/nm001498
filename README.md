@@ -10,12 +10,12 @@ This BIDS dataset contains raw functional Near-Infrared Spectroscopy (fNIRS) rec
 
 ## Study Design, Participants, Sessions, and Tasks
 
-The study compared prefrontal cerebral hemodynamics between 1 male patient with treatment-resistant Major Depressive Disorder (MDD) undergoing five sessions of right unilateral modified electroconvulsive therapy (MECT) and 26 age- and sex-matched right-handed Mandarin-speaking healthy male controls:
+The study compared prefrontal cerebral hemodynamics between one patient with treatment-resistant Major Depressive Disorder (MDD) undergoing five sessions of right unilateral modified electroconvulsive therapy (MECT) and 26 right-handed Mandarin-speaking healthy male controls:
 
 - **Participants (`participants.tsv`, 27 total)**:
   - `sub-01` through `sub-22` (`group = "Join the group"`, 22 healthy controls): healthy control participants included in the published analysis (mean age 26.55 ± 2.44 years).
   - `sub-23` through `sub-26` (`group = "Not in the group"`, 4 healthy controls): healthy control participants excluded from the paper's subsequent analysis due to suboptimal data quality, retained here as released on Figshare.
-  - `sub-MDD01` (`group = "MDD"`, 1 patient): the 24-year-old male MDD patient who underwent five MECT sessions.
+  - `sub-MDD01` (`group = "MDD"`, 1 patient): one patient with MDD recorded under five MECT sessions.
 - **Sessions (6 longitudinal sessions, present only for `sub-MDD01`)**:
   - `ses-Pre`: baseline assessment prior to MECT.
   - `ses-First`, `ses-Second`, `ses-Third`, `ses-Fourth`, `ses-Last`: follow-up assessments conducted 8-24 hours after the 1st, 2nd, 3rd, 4th, and 5th (final) MECT treatments, respectively (with a 1-day rest interval between treatments).
