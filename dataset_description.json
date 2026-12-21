@@ -28,5 +28,6 @@
   "EthicsApprovals": [
     "This study was granted ethical approval by the Ethics Committee of the Sichuan Mental Health Center."
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.4",
+  "DatasetDOI": "10.82901/nemar.nm001498"
 }
