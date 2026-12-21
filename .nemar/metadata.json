@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral hemodynamics in one patient with treatment-resistant major depressive disorder across five sessions of right unilateral modified electroconvulsive therapy (MECT), alongside 26 matched healthy male controls. Participants performed a Chinese phonological verbal fluency task, and the patient also completed 5-minute eyes-closed resting-state recordings at baseline and after each treatment. Data were converted to BIDS-NIRS (SNIRF) from a public Figshare release.",
-  "methods_description": "Recordings used a Wuhan Znion BS-3000 53-channel fNIRS system (16 sources, 16 detectors, 690 and 830 nm, 3 cm source-detector spacing over prefrontal cortex, 20 Hz sampling). The MDD patient was assessed at baseline and 8-24 hours after each of five MECT treatments, while healthy controls were recorded once during the verbal fluency task.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral hemodynamics in one patient with treatment-resistant major depressive disorder across five sessions of right unilateral modified electroconvulsive therapy (MECT), alongside 26 healthy male controls. Participants performed a Chinese phonological verbal fluency task, and the patient also completed a 5-minute resting-state recording in each session. Data are provided in BIDS-NIRS (SNIRF) format, converted from the public Figshare release.",
+  "methods_description": "Recordings used a Wuhan Znion BS-3000 53-channel fNIRS system (16 sources, 16 detectors, 690 and 830 nm, 3 cm source-detector spacing) over the prefrontal cortex at a 20 Hz sampling rate. The patient was assessed at baseline and 8-24 hours after each of five MECT treatments, with a resting-state recording followed by a verbal fluency task. Healthy controls completed the verbal fluency task once.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,15 +25,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "verbal fluency task"
     },
     {
       "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -74,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c2a45052df0acea87641e2a869adf8994152a939665f68c3fb9fed3650d42a36"
+  "source_hash": "007849723a55a0d326381cb6de1155eba462df23b175d9973a14880dd454073a"
 }
