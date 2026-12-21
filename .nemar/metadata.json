@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dynamic Assessment of Cerebral Hemodynamics in Depressive Patients Under Modified Electroconvulsive Therapy",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral hemodynamics in one patient with treatment-resistant major depressive disorder across five sessions of right unilateral modified electroconvulsive therapy (MECT), alongside 26 healthy male controls. Participants performed a Chinese phonological verbal fluency task, and the patient also completed a 5-minute resting-state recording in each session. Data are provided in BIDS-NIRS (SNIRF) format, converted from the public Figshare release.",
-  "methods_description": "Recordings used a Wuhan Znion BS-3000 53-channel fNIRS system (16 sources, 16 detectors, 690 and 830 nm, 3 cm source-detector spacing) over the prefrontal cortex at a 20 Hz sampling rate. The patient was assessed at baseline and 8-24 hours after each of five MECT treatments, with a resting-state recording followed by a verbal fluency task. Healthy controls completed the verbal fluency task once.",
+  "description": "This dataset provides raw functional near-infrared spectroscopy (fNIRS) recordings of prefrontal cerebral hemodynamics, converted to BIDS-NIRS (SNIRF). It includes one patient with treatment-resistant major depressive disorder recorded across six sessions of right unilateral modified electroconvulsive therapy (MECT), and 26 healthy male controls. Participants performed a Chinese phonological verbal fluency task, and the patient also completed a 5-minute eyes-closed resting-state recording in each session.",
+  "methods_description": "Recordings used a Wuhan Znion BS-3000 fNIRS system with 16 sources and 16 detectors (53 channels, 690 and 830 nm, 3 cm source-detector spacing) over the prefrontal cortex, sampled at 20 Hz. The patient was assessed at baseline and 8-24 hours after each of five MECT treatments, and the verbal fluency task followed the resting-state recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,21 +14,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Electroconvulsive Therapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004565"
-    },
-    {
       "term": "Major Depressive Disorder",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003865"
     },
     {
-      "term": "verbal fluency task"
+      "term": "Electroconvulsive Therapy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004565"
     },
     {
       "term": "cerebral hemodynamics"
+    },
+    {
+      "term": "verbal fluency task"
     },
     {
       "term": "prefrontal cortex"
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "007849723a55a0d326381cb6de1155eba462df23b175d9973a14880dd454073a"
+  "source_hash": "c25cab867814e524d6b0c2d0e754a5c6304fb7fabc594343fa84cdd8a160f880"
 }
